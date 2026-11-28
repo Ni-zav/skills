@@ -4,6 +4,7 @@ Generated from the canonical skill folders by `npm run dashboard`.
 
 | Skill | Summary | Eval prompts | Path |
 | --- | --- | ---: | --- |
+| `ai-search-visibility` | Measure AI search visibility and coding-agent adoption | 5 | `skills/ai-search-visibility` |
 | `android-custom-ui-performance` | Optimize Java/View/Canvas Android interfaces | 3 | `skills/android-custom-ui-performance` |
 | `archviz-interchange-engineer` | Build reliable CAD/BIM and 3D interchange | 3 | `skills/archviz-interchange-engineer` |
 | `blender-extension-builder` | Build Blender extension add-ons | 3 | `skills/blender-extension-builder` |

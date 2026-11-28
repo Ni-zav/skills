@@ -1,5 +1,16 @@
 [
   {
+    "name": "ai-search-visibility",
+    "description": "Audit and improve how products, companies, and developer tools are discovered, cited, recommended, and accurately used by AI search engines and coding agents. Use when doing GEO/AEO, LLM visibility or share-of-voice audits, AI search competitor research, citation-gap analysis, branded hallucination checks, AI referral measurement, or SDK/API discoverability and agent onboarding tests.",
+    "short_description": "Measure AI search visibility and coding-agent adoption",
+    "path": "skills/ai-search-visibility",
+    "eval_prompts": 5,
+    "provenance": true,
+    "agents": {
+      "openai": true
+    }
+  },
+  {
     "name": "android-custom-ui-performance",
     "description": "Build and optimize Android interfaces based on classic View/Canvas/custom drawing rather than Compose, especially launchers, camera/document tools, dense custom UIs, and Java apps where frame time, allocations, gesture latency, geometry caching, redraw frequency, and lifecycle correctness matter. Use when UI feels slow, typing/search stutters, Canvas drawing is heavy, a custom launcher needs compact high-performance rendering, or the code intentionally avoids RecyclerView/Compose.",
     "short_description": "Optimize Java/View/Canvas Android interfaces",

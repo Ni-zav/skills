@@ -36,6 +36,7 @@ These are intentionally general, but each adds a procedure rather than a persona
 ### Cloud, web, and product infrastructure
 
 - `cloudflare-edge-operator` — Workers, Static Assets, Pages migration, R2, D1, Queues, Workflows, bindings, Wrangler, observability, and deployment debugging.
+- `ai-search-visibility` — measure AI search recommendations, citations, competitor visibility, fact accuracy and developer-agent adoption; diagnose source gaps and verify fixes.
 - `seo-dynamic-web` — technical SEO for dynamic/JavaScript sites, localization, metadata, structured data, crawlability, sitemaps, canonicals, and rendered-content verification.
 - `webgl-spatial-ui-engineer` — Three.js/WebGL spatial products such as plot viewers, image-to-3D tools, 360 tours, architecture viewers, and large interactive scenes.
 - `pixel-streaming-operator` — Unreal Pixel Streaming signalling, WebRTC, STUN/TURN, SFU, reverse proxy/tunnel, and production diagnostics.

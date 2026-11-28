@@ -16,6 +16,7 @@ This is intentionally different from `RESEARCH.md`:
 
 ## Skills
 
+- [`ai-search-visibility`](skills/ai-search-visibility/references/provenance.md)
 - [`android-custom-ui-performance`](skills/android-custom-ui-performance/references/provenance.md)
 - [`archviz-interchange-engineer`](skills/archviz-interchange-engineer/references/provenance.md)
 - [`blender-extension-builder`](skills/blender-extension-builder/references/provenance.md)

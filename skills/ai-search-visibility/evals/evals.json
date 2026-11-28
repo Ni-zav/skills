@@ -1,0 +1,9 @@
+{
+  "prompts": [
+    "Audit why our architecture software is rarely recommended by ChatGPT, Gemini, and Perplexity. Compare Indonesian and international buyers, find cited competitor pages, and give us evidence-backed fixes within a small budget.",
+    "We changed our SaaS pricing last month but AI answers still quote old prices. Find the sources of wrong claims and verify whether the corrected content changes answers, without mixing branded checks into discovery metrics.",
+    "Can coding agents discover our open-source SDK, install it from scratch, authenticate, and complete a real API task using only public docs? Test supported versions and show where the agents fail.",
+    "We have no paid AI API keys or browser automation. Design a reproducible manual GEO baseline and separate observed results from unavailable platforms.",
+    "ChatGPT mentions our brand often but never recommends it. Show whether we have improved against a fixed competitor cohort rather than just counting mentions."
+  ]
+}

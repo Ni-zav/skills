@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI Search Visibility"
+  short_description: "Measure AI search visibility and coding-agent adoption"
+  default_prompt: "Use $ai-search-visibility to audit AI search recommendations and citations, verify product claims, compare competitors, and test developer-agent onboarding where relevant."
