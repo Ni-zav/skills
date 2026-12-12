@@ -125,3 +125,7 @@ The canonical skill content should remain host-neutral. Host-specific UI or tool
 ## Research basis
 
 See `RESEARCH.md` for current standards and fast-moving domain references, `PROVENANCE.md` for per-skill source lineage, and `DOGFOOD.md` for the usage/evaluation loop.
+
+## Standalone skill discovery
+
+See [STANDALONE.md](STANDALONE.md) for independently packaged skills and upstream references. These are not bundled in the local installation catalog.
