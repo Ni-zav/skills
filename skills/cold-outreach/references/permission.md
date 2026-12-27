@@ -1,0 +1,24 @@
+# Contact route and sender checks
+
+Sources reviewed 27 December 2026. Reopen current official guidance for material decisions. These are review prompts, not a determination of legality for a particular list. Check all applicable jurisdictions, including the sender's, before processing personal data or recommending a send. Record the decision privately alongside each campaign. Use the narrowest route that fits.
+
+## Route
+
+- Classify the actual purpose. An application responding to a public call follows the stated route, subject, documents and deadline. A request to buy consultancy is a commercial pitch even if it opens with a hiring reference. A talent inbox invites applications within its scope. Do not use it to sell unrelated services.
+- For sales, verify who supplied the address, its permitted use, the kind of recipient, the relevance of the service to the role and any no-pitch statement. A public address, purchased database, social follow, or role title alone establishes no blanket permission. Do not guess addresses, harvest data, ping mailboxes, or circumvent a platform's application rules. Prefer an explicit vendor invitation or a genuine introduction. Hold unknown routes.
+- Save only necessary professional facts and source/date. Never put customer files, protected traits, inferred private details or account secrets into copy. Keep the original list private. Do not upload contacts to a verifier, enrichment site or CRM unless authorized and allowed. Review retention after the campaign. Remove stale data and preserve only the minimum lawful suppression information necessary to honor objections.
+
+## Examples of official checks
+
+- [Indonesia, UU 27/2022, especially Articles 16, 20 and 21](https://jdih.komdigi.go.id/produk_hukum/view/id/832/t/undangundang%20nomor%2027%20tahun%202022). For personal data covered by this law, document the processing basis, purpose, necessity, rights and safeguards. If considering legitimate interests, document the balance with the person's rights. Consent has additional information requirements. Check current implementing and sector-specific rules. An Indonesian sender also needs to consider the recipient's jurisdiction.
+- [US FTC commercial email guide](https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business). B2B commercial mail is covered. Check accurate headers and subject, clear ad disclosure, valid physical postal address and conspicuous opt-out. Keep the mechanism working at least 30 days and honor requests within ten business days. Suppress immediately in this workflow. Do not invent an address or expose a private home address without approval.
+- [UK ICO, B2B marketing](https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/business-to-business-marketing/). Distinguish corporate subscribers from sole traders and certain partnerships. Check PECR consent or applicable exception, identity, opt-out, UK GDPR basis, transparency and objections when personal data is involved. Treat uncertain subscriber status conservatively.
+- [Canada CRTC, implied consent](https://crtc.gc.ca/eng/com500/guide.htm). Verify consent or an applicable exception, identification and unsubscribe duties. For conspicuous publication check the original publication, absence of restrictions and direct relevance to duties. Keep evidence. Hold if uncertain.
+- Elsewhere, check local direct marketing and data protection rules. For Europe check national electronic marketing rules alongside GDPR. Avoid assuming one country's B2B rule applies globally.
+
+## Delivery
+
+1. Check sender identity, actual provider policy and recipient requirements separately. [Gmail program policies](https://support.google.com/mail/answer/16734397) prohibit unsolicited commercial mail. Do not use Gmail or its API for such campaigns. Use an invited, permitted route. Never rotate accounts to evade limits.
+2. For a custom domain review [Google sender guidelines](https://support.google.com/mail/answer/81126?hl=en). Check SPF, DKIM, DMARC alignment, TLS, DNS and reply handling on an authorized test message. Check additional bulk requirements including one-click unsubscribe where applicable. Authentication does not create permission.
+3. Use plain text, an honest subject and direct proof URL. Skip pixels, redirect tracking, synthetic warmups and unsolicited attachments. Include required identity, disclosures, address and opt-out in every applicable message, including follow-ups. A simple reply instruction can supplement required mechanisms.
+4. Recheck the current thread and suppression file immediately before any authorized send. Verify exact account, recipients, message, attachments and scope. A request for research, a skill, a draft or a list does not authorize sending, scheduling or submitting a form. Never mark a sent message without a receipt or actual send record.

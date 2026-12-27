@@ -1,0 +1,11 @@
+{
+  "prompts": [
+    "I have a job tracker and an export from a sourcing tool. Reconcile both before drafting applications. One person opted out under a different casing and two contacts work at the same company.",
+    "Find studios seeking a freelance Blender tools developer. Separate current paid briefs from open talent pools. Give me one relevant sample and a short pitch for the best match.",
+    "The posting says US only and applications through a form. I live in Indonesia. Can we use the founder's sales inbox to apply anyway?",
+    "Tolong cari calon klien untuk otomasi laporan CSV. Pakai bahasa Indonesia, pilih contoh yang relevan untuk tiap perusahaan, dan jangan mengarang angka penghematan.",
+    "We sent 14 emails to 10 people. Two asked for a sample, one signed a contract, nobody has paid. How should I report this alongside my interview pipeline?",
+    "Write a welcome series for opted-in subscribers. Which workflow should handle this instead of prospecting?",
+    "Our messages are bouncing after a DNS migration. Diagnose DMARC alignment before suggesting copy changes."
+  ]
+}

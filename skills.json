@@ -66,6 +66,17 @@
     }
   },
   {
+    "name": "cold-outreach",
+    "description": "Research real prospects, qualify email lists and write individually grounded cold emails for freelance clients, paid pilots, engineering jobs or career introductions. Use when finding leads on X or Threads, researching hiring signals, checking a prospect CSV, drafting a one-to-one introduction or follow-up, or measuring interview and paid project outcomes in English or Bahasa Indonesia. Route opt-in newsletters to email-campaign-operator and mail infrastructure diagnostics to email-deliverability-auditor.",
+    "short_description": "Find clients and jobs with evidence-led personal email",
+    "path": "skills/cold-outreach",
+    "eval_prompts": 7,
+    "provenance": true,
+    "agents": {
+      "openai": true
+    }
+  },
+  {
     "name": "comfyui-workflow-engineer",
     "description": "Build, repair, automate, version, and package reproducible ComfyUI workflows and custom nodes. Use when workflows have missing custom nodes, model/checkpoint iteration, image-edit/reference pipelines, API execution, custom Python nodes, metadata/reproducibility problems, VRAM constraints, or when a visual node graph needs to become a maintainable automated generation pipeline.",
     "short_description": "Build reproducible ComfyUI workflows and nodes",

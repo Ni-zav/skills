@@ -10,6 +10,7 @@ Generated from the canonical skill folders by `npm run dashboard`.
 | `blender-extension-builder` | Build Blender extension add-ons | 3 | `skills/blender-extension-builder` |
 | `blender-large-scene-performance` | Optimize huge Blender scenes and add-on workloads | 3 | `skills/blender-large-scene-performance` |
 | `cloudflare-edge-operator` | Build and debug production Cloudflare edge apps | 3 | `skills/cloudflare-edge-operator` |
+| `cold-outreach` | Find clients and jobs with evidence-led personal email | 7 | `skills/cold-outreach` |
 | `comfyui-workflow-engineer` | Build reproducible ComfyUI workflows and nodes | 3 | `skills/comfyui-workflow-engineer` |
 | `computer-vision-document-pipeline` | Build robust capture-to-PDF document scanning | 3 | `skills/computer-vision-document-pipeline` |
 | `email-campaign-operator` | Design and optimize value-first email campaigns | 6 | `skills/email-campaign-operator` |

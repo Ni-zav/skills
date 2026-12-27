@@ -1,0 +1,26 @@
+# Evidence for choosing an outreach tactic
+
+Reviewed 27 December 2026. Read across the outcome column before borrowing a tactic. A reply, a scheduled meeting, a signed agreement and money received measure different things. These sources do not establish a universal script. Reopen the originals when updating numbers. Treat changing articles as dated snapshots.
+
+## Outcomes from practitioners
+
+| Source | What the author reports | Decision and limitation |
+|---|---|---|
+| [Jake Jorgovan, freelance websites](https://jake-jorgovan.com/blog/cold-emailing) | $12,030 in work closed in his first seven months, originally reported in 2014. He describes finding similar buyers, using a relevant case and following up once. | Start from one specific piece of work, then look for another team with that same workflow. This is retrospective, self-reported closed business. No audited collections, cost, or usable control group. |
+| [Zach Holman, The Cold Email](https://zachholman.com/posts/cold-email) | Replied by email to Chris Wanstrath’s 2010 hiring tweet. Met the team weeks later and joined GitHub. Also discusses survivorship bias. | A live hiring signal can justify a short introduction. The employer advertised interest. One early startup hire tells us little about unexplained applications to modern large employers. |
+| [Diego Diaz, Ycode](https://diegodiazwrites.medium.com/how-one-tweet-and-a-cold-email-landed-me-my-dream-job-c54c77fe6be8) | Describes a beta enquiry, a concrete suggestion in a Twitter discussion about launching a subset of the product, feedback and eventual community/project work. Includes screenshots. | Give the team a useful observation they can evaluate. This grew into a relationship over multiple interactions. It was neither a one-email close nor an engineering hire. |
+| [Philip Su, getting an interview](https://molochinations.substack.com/p/how-i-got-a-job-at-openai) | His initial OpenAI application went nowhere. A former teammate helped him get a screen a year later. | Prefer a real introduction where appropriate. Log that separately. Different timing, applicant and channel make this a counterexample to attributing every hire to copy. |
+| [Freelance designer, Reddit](https://www.reddit.com/r/Entrepreneurs/comments/1lexwx9/) | An anonymous account claims 1,700 emails, 54 replies, 17 conversations, five signed clients. About 3.18 replies and 0.29 signed clients per 100 messages. | Count the whole funnel. Unknown unique recipients, attribution, payment and commercial incentives. Low confidence. No endorsement of the tools, list sourcing or volume. |
+| [Video editing agency, Reddit](https://www.reddit.com/r/agency/comments/1e8mnf6/) | Reports roughly 100 personalized messages to YouTubers and zero responses. | Include failures. “Personalized” is self-described, and delivery, timing and fit are unknown. Silence alone cannot diagnose copy. |
+
+## Research with denominators
+
+1. [Gong, CTA analysis](https://www.gong.io/blog/this-surprising-cold-email-cta-will-help-you-book-a-lot-more-meetings). In an observational analysis of 304,174 emails, their outcome was booking a meeting within ten days. An interest question performed best for cold emails. A specific time worked better once a deal was underway. Test asking whether the work matters before asking for calendar time. Selection effects, seller skill and account stage can explain differences. The 304,174 includes more than the cold subset.
+2. [Belkins, 2026 report on 2025 campaigns](https://belkins.io/blog/cold-email-response-rates). Across 7.5 million cold emails, they report 0.45% replies per email sent. They describe a change from an opener denominator. Avoid comparing earlier rates directly. Agency clients, net-new contacts, and repeated touches make this unsuitable as a target for a handful of invited applications.
+3. [Sahni, Wheeler and Chintagunta, Marketing Science 2018](https://www.gsb.stanford.edu/faculty-research/publications/personalization-email-marketing-role-non-informative-advertising). Randomized consumer advertising experiments across three businesses. In the main experiment, including a name in the subject moved leads from 0.39% to 0.51%, a 0.12 percentage-point increase. Stronger causal design, weaker match to individual technical outreach. No support here for assuming AI compliments, extensive profiling or name tokens win jobs.
+
+## How to update the evidence
+
+Search X, Threads, Hacker News, personal blogs and communities for first-person posts showing the ask, attempted contacts, real replies and end result. Search failures and no-reply reports too. Prefer original screenshots with context or a first-person write-up. Label secondhand reporting, promotional claims, cropped metrics and missing denominators. Never represent an inaccessible post as verified or count reposts as independent campaigns.
+
+Keep date, link, author, sample, market, message vs recipient denominator, outcome window, attribution, commercial interest and uncertainty. Separate invitations, referrals and unsolicited attempts. Replace a default only when the source fits the same decision, or when comparable observations from the user's own campaign justify it. The batch sizes, time budgets, freshness cutoff and follow-up intervals in this skill are operating choices.

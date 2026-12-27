@@ -22,6 +22,7 @@ This is intentionally different from `RESEARCH.md`:
 - [`blender-extension-builder`](skills/blender-extension-builder/references/provenance.md)
 - [`blender-large-scene-performance`](skills/blender-large-scene-performance/references/provenance.md)
 - [`cloudflare-edge-operator`](skills/cloudflare-edge-operator/references/provenance.md)
+- [`cold-outreach`](skills/cold-outreach/references/provenance.md)
 - [`comfyui-workflow-engineer`](skills/comfyui-workflow-engineer/references/provenance.md)
 - [`computer-vision-document-pipeline`](skills/computer-vision-document-pipeline/references/provenance.md)
 - [`email-campaign-operator`](skills/email-campaign-operator/references/provenance.md)

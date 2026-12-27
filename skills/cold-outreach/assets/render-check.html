@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Render Check · Synthetic example</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f6f2;color:#19282a;font:16px/1.5 system-ui,sans-serif}
+main{max-width:1030px;margin:auto;padding:30px 28px}header,footer,.bar{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+header,footer{font-size:13px;color:#456060}header{border-bottom:1px solid #ccd6cf;padding-bottom:17px}
+strong{font-weight:650}header strong{letter-spacing:2px;color:#005e58;font-size:13px}
+h1{font-size:clamp(29px,5vw,50px);letter-spacing:-.045em;margin:32px 0 4px;line-height:1.15}
+p{margin:0 0 23px;color:#486163}section{background:white;border:1px solid #d3dcd9;border-radius:12px;overflow:hidden}
+.bar{padding:17px 21px}.bar strong{font-size:19px}button{font:inherit;font-size:14px;font-weight:550;border:1px solid #c8d5d1;background:white;color:#194d4b;border-radius:7px;padding:8px 13px;cursor:pointer}button:hover{background:#e2f3eb}button.primary{background:#005d55;color:white;border-color:#005d55}button.primary:hover{background:#00453f}
+.actions{display:flex;gap:7px;flex-wrap:wrap}table{width:100%;border-collapse:collapse;text-align:left;font-size:14px}th,td{padding:10px 20px;border-top:1px solid #e0e7e3}th{background:#f1f5f2;font-size:12px;color:#4a6261;font-weight:600}td:first-child{font-family:monospace}td:last-child{color:#456060}td b{font-weight:550;display:inline-block;padding:2px 8px;border-radius:5px;background:#e1f5ed;color:#00694c}b.warn{background:#ffedcc;color:#794209}b.bad{background:#ffe4db;color:#9d341e}
+.scroll{overflow:auto}details{margin:18px 0 22px;border:1px solid #d3dcd9;padding:14px 19px;border-radius:10px;background:#fff}summary{cursor:pointer;font-size:15px;font-weight:600}details p{font-size:14px;margin:12px 0}.lists{display:grid;grid-template-columns:1fr 1fr;gap:18px;font-size:14px}textarea{display:block;margin:6px 0 13px;width:100%;font:14px/1.6 monospace;min-height:176px;padding:10px;border:1px solid #a4bab2;border-radius:6px;resize:vertical}footer{border-top:1px solid #ccd6cf;padding-top:15px}a{color:#00645c}#message{font-size:14px;margin:0;color:#962f1b}
+@media(max-width:650px){.lists{grid-template-columns:1fr}main{padding:20px 14px}th,td{padding:10px}td:first-child{overflow-wrap:anywhere}table{font-size:13px}.bar{padding:13px}}
+</style>
+<main>
+<header><strong>RENDER CHECK</strong><span>Blender pipeline sample &nbsp; / &nbsp; Synthetic data</span></header>
+<h1 id="headline" aria-live="polite">Compare a render batch</h1>
+<p id="caption">Match filenames against a shot list before handing off a pack.</p>
+<section>
+<div class="bar"><strong id="score">Batch report</strong><div class="actions"><button id="reset">Reset sample</button><button class="primary" id="fix">Show corrected batch</button></div></div>
+<div class="scroll"><table><thead><tr><th scope="col">Filename</th><th scope="col">Count</th><th scope="col">Status</th><th scope="col">Next step</th></tr></thead><tbody id="rows"></tbody></table></div>
+</section>
+<details><summary>Check your own filenames</summary>
+<p>Paste one filename per line, without folders. Use a unique expected name per shot. Matching is case-sensitive. Duplicate names can come from different folders. This checks filenames only. It never inspects image content or uploads your data.</p>
+<div class="lists"><label>Expected filenames<textarea id="expected" spellcheck="false"></textarea></label><label>Delivered filenames<textarea id="actual" spellcheck="false"></textarea></label></div>
+<button id="compare" class="primary">Compare lists</button><p role="alert" id="message"></p></details>
+<footer><span>Local example · Synthetic filenames only</span><span>No upload required</span></footer>
+</main>
+<script>
+const get=id=>document.getElementById(id);
+const sample=['amber_front.png','amber_side.png','amber_back.png','indigo_front.png','indigo_side.png','indigo_back.png'];
+function render(expected,actual){
+ const counts=new Map(expected.map(name=>[name,0]));
+ for(const name of actual)counts.set(name,(counts.get(name)||0)+1);
+ const body=get('rows');body.replaceChildren();
+ let good=0;const required=new Set(expected);
+ for(const [name,n] of counts){
+  let [status,action,style]=!required.has(name)?['Unexpected','Check the shot list','warn']:n===0?['Missing','Render this view','bad']:n>1?['Duplicate','Keep the intended version','warn']:['OK','Ready',''];
+  if(status==='OK')good++;
+  const row=body.insertRow();row.insertCell().textContent=name;row.insertCell().textContent=n;
+  const tag=document.createElement('b');tag.className=style;tag.textContent=status;row.insertCell().append(tag);row.insertCell().textContent=action;
+ }
+ const issues=counts.size-good;
+ get('headline').textContent=issues===0?'Every filename matches.':expected.length===actual.length?'Right count. Wrong files.':'The batch needs a check.';
+ get('caption').textContent=expected.length+' expected  ·  '+actual.length+' delivered  ·  '+good+' matched exactly once';
+ get('score').textContent=issues?issues+(issues===1?' filename needs review':' filenames need review'):'Ready for visual review';
+ get('fix').disabled=issues===0;get('fix').hidden=issues===0;
+ get('message').textContent='';
+}
+function sampleBatch(){
+ const actual=[...sample];actual[4]=sample[3];get('expected').value=sample.join('\n');get('actual').value=actual.join('\n');render(sample,actual);
+}
+const names=id=>get(id).value.split(/\r?\n/).map(s=>s.trim()).filter(Boolean);
+function compare(correct){
+ const expected=names('expected'), actual=names('actual');
+ if(!expected.length||new Set(expected).size!==expected.length||Math.max(expected.length,actual.length)>2000){
+ get('message').textContent='Enter a nonempty, unique expected list and at most 2,000 entries per list. The report above still shows the last valid batch.';get('message').closest('details').open=true;return;}
+ if(correct)get('actual').value=expected.join('\n');
+ render(expected,correct?expected:actual);
+}
+get('reset').onclick=sampleBatch;get('fix').onclick=()=>compare(true);get('compare').onclick=()=>compare(false);
+for(const id of ['expected','actual'])get(id).oninput=()=>{get('message').textContent='Compare lists to refresh the report.';get('fix').hidden=true};
+sampleBatch();
+</script>
+</html>

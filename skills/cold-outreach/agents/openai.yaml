@@ -1,0 +1,4 @@
+interface:
+  display_name: "Cold Outreach"
+  short_description: "Find clients and jobs with evidence-led personal email"
+  default_prompt: "Use $cold-outreach to verify prospects, check prior contact, and draft individual emails for paid projects or job applications."

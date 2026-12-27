@@ -61,6 +61,7 @@ These are intentionally general, but each adds a procedure rather than a persona
 
 ### Communications and email marketing
 
+- [`cold-outreach`](skills/cold-outreach/SKILL.md) — research individual job and freelance opportunities, reconcile contact history, draft specific introductions and track paid work or interviews. See the [job search handoff](skills/cold-outreach/references/handoff.md).
 - `email-campaign-operator` — permission-based newsletters, welcome/nurture campaigns, segmented useful copy, contextual CTAs, and experimentation.
 - `email-deliverability-auditor` — sender authentication, provider policies, unsubscribes, suppression, diagnostics, and pre-send readiness.
 
